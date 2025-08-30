@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Naipan Abdinegara and I'm a young programmer student, from indonesia</p>
+<p align="left">My name is Naipan Abdinegara and I'm a young programmer student, from indonesia.</p>
 
 ###
 
